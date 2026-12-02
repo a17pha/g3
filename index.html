@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARGUMON — Tabiiy shifobaxsh yog‘</title>
+    <!-- Tailwind CSS yuklanishi -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel (sarlavha uchun) va Plus Jakarta Sans (matnlar uchun) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Cinzel"', 'serif'],
+                    },
+                    colors: {
+                        royal: {
+                            950: '#041020',
+                            900: '#0f2942',
+                            800: '#163b5e',
+                            700: '#215280',
+                        },
+                        skybrand: {
+                            50: '#eef6fc',
+                            100: '#eaf4fc',
+                            200: '#e2f0fb',
+                            300: '#cde3f5',
+                            400: '#b4d4ee',
+                            500: '#8ebee4',
+                            600: '#64a1d1',
+                        },
+                        gold: {
+                            50: '#fefaf0',
+                            100: '#fbf0d9',
+                            200: '#f2d694',
+                            300: '#e6be6a',
+                            400: '#d4af37',
+                            500: '#b8860b',
+                            600: '#9a6e06',
+                        },
+                        burgundy: {
+                            50: '#fdf2f4',
+                            100: '#fce4e8',
+                            700: '#8a2333',
+                            800: '#5e1924',
+                        },
+                        emeraldbrand: {
+                            50: '#f0f9f4',
+                            100: '#dcf2e6',
+                            700: '#1e5c40',
+                            800: '#16422e',
+                        },
+                        telegram: {
+                            DEFAULT: '#229ED9',
+                            hover: '#1b89bd',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-skybrand-300 via-[#c2dcf2] to-skybrand-400 min-h-screen text-royal-900 font-sans antialiased selection:bg-gold-200 selection:text-royal-950">
+
+    <!-- Asosiy konteyner -->
+    <div class="max-w-2xl mx-auto px-4 py-6 sm:py-10">
+
+        <!-- 1. Eng tepada lug'at (alifbo) tanlash paneli -->
+        <header class="bg-skybrand-100/90 backdrop-blur-md border border-skybrand-500/40 rounded-2xl shadow-md shadow-royal-900/5 p-3 sm:p-4 mb-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <!-- Lug'at tanlash sarlavhasi (h1 tegida) -->
+            <div class="flex items-center gap-2.5 text-royal-800">
+                <svg class="w-5 h-5 text-royal-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"></path>
+                </svg>
+                <h1 id="lang-label" class="text-sm sm:text-base font-bold tracking-wide text-royal-900 m-0">
+                    Lug‘at tanlash:
+                </h1>
+            </div>
+
+            <!-- Lotin / Kirill almashtirish tugmalari -->
+            <div class="inline-flex bg-skybrand-300/75 border border-skybrand-500/40 p-1 rounded-xl w-full sm:w-auto" role="group" aria-label="Alifbo tanlash">
+                <button type="button" id="btn-lat" onclick="setLanguage('lat')"
+                    class="flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-bold transition-all duration-200 bg-gradient-to-r from-gold-300 to-gold-400 text-royal-950 shadow-sm cursor-pointer">
+                    <h1 class="text-sm font-bold m-0 leading-none">Lotincha</h1>
+                </button>
+                <button type="button" id="btn-cyr" onclick="setLanguage('cyr')"
+                    class="flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 text-royal-800 hover:text-royal-950 cursor-pointer">
+                    <h1 class="text-sm font-semibold m-0 leading-none">Кириллча</h1>
+                </button>
+            </div>
+        </header>
+
+        <!-- 2. Mahsulot haqidagi asosiy ma'lumotlar kartasi (Barcha matnlar <h1> ichida) -->
+        <main class="bg-skybrand-100/90 backdrop-blur-md rounded-3xl shadow-xl shadow-royal-900/10 border border-skybrand-500/45 overflow-hidden">
+            
+            <!-- Yuqori Hero / Sarlavha div (Orqa fonida photo_2026-12-02_21-00-32.jpg joylashgan) -->
+            <div class="relative min-h-[270px] sm:min-h-[320px] px-6 py-10 sm:px-10 sm:py-12 flex flex-col items-center justify-end text-center border-b border-skybrand-500/40 overflow-hidden"
+                 style="background-image: linear-gradient(rgba(15, 41, 66, 0.35), rgba(15, 41, 66, 0.78)), url('image.png'); background-size: cover; background-position: center;">
+                
+                <!-- Yuqori qismdagi tabiiylik nishoni -->
+                <div class="inline-flex items-center gap-2 bg-skybrand-100/90 backdrop-blur-md border border-gold-300 text-royal-900 px-4 py-1.5 rounded-full shadow-md">
+                    <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+                    <h1 id="badge-text" class="text-xs font-extrabold uppercase tracking-widest m-0 text-royal-900">
+                        100% Tabiiy Mahsulot
+                    </h1>
+                </div>
+
+                <!-- Asosiy brend nomi va taglavha (h1) -->
+                <div class="mt-36 sm:mt-44 bg-royal-950/45 backdrop-blur-[2px] px-6 py-3 rounded-2xl border border-gold-300/30">
+                    <h1 id="brand-title" class="font-serif text-3xl sm:text-5xl font-extrabold text-gold-200 tracking-[0.14em] drop-shadow-[0_4px_12px_rgba(0,0,0,0.95)] mb-1">
+                        ARGUMON
+                    </h1>
+
+                    <!-- Taglavha / izoh (h1) -->
+                    <h1 id="brand-subtitle" class="text-sm sm:text-lg font-medium text-skybrand-50 tracking-wide drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)] m-0">
+                        (Tabiiy shifobaxsh yog‘)
+                    </h1>
+                </div>
+            </div>
+
+            <!-- 50/50 muvozanatli havo rang matnli bo'limlar -->
+            <div class="p-6 sm:p-9 space-y-6 bg-gradient-to-b from-skybrand-100/80 via-skybrand-200/75 to-skybrand-100/85">
+
+                <!-- Tarkibi bo'limi -->
+                <section class="bg-skybrand-200/85 border border-skybrand-500/45 rounded-2xl p-5 shadow-sm transition-all duration-300 hover:shadow-md hover:border-burgundy-700/35">
+                    <h1 id="tarkibi-title" class="text-base sm:text-lg font-extrabold text-burgundy-800 mb-2 flex items-center gap-2">
+                        Tarkibi:
+                    </h1>
+                    <h1 id="tarkibi-text" class="text-base sm:text-lg font-medium text-royal-900 leading-relaxed m-0">
+                        100% tabiiy otning tizza va bo‘yin (yol) qismidan olingan toza yog‘.
+                    </h1>
+                </section>
+
+                <!-- Tayyorlash usuli bo'limi -->
+                <section class="bg-skybrand-200/85 border border-skybrand-500/45 rounded-2xl p-5 shadow-sm transition-all duration-300 hover:shadow-md hover:border-emeraldbrand-700/35">
+                    <h1 id="tayyorlash-title" class="text-base sm:text-lg font-extrabold text-emeraldbrand-800 mb-2">
+                        Tayyorlash usuli:
+                    </h1>
+                    <h1 id="tayyorlash-text" class="text-base sm:text-lg font-medium text-royal-900 leading-relaxed m-0">
+                        Bir butun idishdagi ARGUMON yog‘iga (40 ml) Menovazin spirtining yarmi (20 ml) qo‘shib, yaxshilab aralashtiriladi.
+                    </h1>
+                </section>
+
+                <!-- Qo'llash tartibi bo'limi -->
+                <section class="bg-skybrand-200/85 border border-skybrand-500/45 rounded-2xl p-5 sm:p-6 space-y-4 shadow-sm">
+                    <h1 id="qollash-title" class="text-lg sm:text-xl font-extrabold text-royal-900 border-b border-skybrand-500/40 pb-3 m-0">
+                        Qo‘llash tartibi:
+                    </h1>
+
+                    <div class="space-y-4 pt-1">
+                        <!-- 1-band -->
+                        <div class="flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-full bg-gradient-to-br from-gold-300 to-gold-400 text-royal-950 flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+                                <h1 class="text-xs font-extrabold m-0">1</h1>
+                            </span>
+                            <h1 id="step-1" class="text-base sm:text-lg font-medium text-royal-900 leading-relaxed m-0">
+                                1. Mahsulotni surtishdan avval teri sohasini iliq nam latta yoki nam salfetka bilan yaxshilab artib tozalash shart.
+                            </h1>
+                        </div>
+
+                        <!-- 2-band -->
+                        <div class="flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-full bg-gradient-to-br from-gold-300 to-gold-400 text-royal-950 flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+                                <h1 class="text-xs font-extrabold m-0">2</h1>
+                            </span>
+                            <h1 id="step-2" class="text-base sm:text-lg font-medium text-royal-900 leading-relaxed m-0">
+                                2. Tayyor bo‘lgan aralashma har kuni tunda, uxlashdan oldin kerakli joyga surtiladi.
+                            </h1>
+                        </div>
+
+                        <!-- 3-band -->
+                        <div class="flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-full bg-gradient-to-br from-burgundy-700 to-burgundy-800 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+                                <h1 class="text-xs font-extrabold m-0">3</h1>
+                            </span>
+                            <h1 id="step-3" class="text-base sm:text-lg font-semibold text-royal-950 leading-relaxed m-0">
+                                3. Nimalar uchun foydalaniladi: mushak og‘rig‘i, singan, chiqib qolgan va peshob ushlay olmaslik, yosh bolalar va kattalar uchun.
+                            </h1>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Havo rang va oltin tusli muvozanatli ajratuvchi chiziq -->
+                <div class="h-px bg-gradient-to-r from-transparent via-skybrand-600/45 to-transparent"></div>
+
+                <!-- 3. Telegram ikonkasi, izoh va tugma qismi -->
+                <footer class="pt-2 pb-2 flex flex-col items-center text-center space-y-4">
+                    
+                    <!-- Telegram ikonkasi va yonida "Telegram kanalimiz" izohi (h1 tegida) -->
+                    <div class="inline-flex items-center justify-center gap-3 bg-skybrand-200/90 border border-skybrand-500/50 px-5 py-3 rounded-2xl shadow-sm">
+                        <!-- Rasmiy Telegram SVG ikonkasi -->
+                        <div class="w-10 h-10 rounded-full bg-telegram flex items-center justify-center text-white shadow-md shadow-sky-500/25 shrink-0">
+                            <svg class="w-5 h-5 -ml-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                        </div>
+                        <h1 id="tg-caption" class="text-lg sm:text-xl font-extrabold text-royal-900 m-0">
+                            Telegram kanalimiz
+                        </h1>
+                    </div>
+
+                    <!-- Pastida to'g'ridan-to'g'ri Telegram kanalga o'tish tugmasi -->
+                    <a href="https://t.me/mazzali_qazi" target="_blank" rel="noopener noreferrer"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gradient-to-r from-telegram to-sky-500 hover:from-telegram-hover hover:to-sky-600 active:scale-[0.98] text-white px-8 py-4 rounded-2xl shadow-lg shadow-sky-500/25 transition-all duration-200 cursor-pointer group">
+                        <svg class="w-6 h-6 text-white transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                        <h1 id="tg-btn-text" class="text-base sm:text-lg font-bold tracking-wide m-0 text-white">
+                            Telegram kanalga o‘tish
+                        </h1>
+                    </a>
+
+                </footer>
+            </div>
+        </main>
+    </div>
+
+    <!-- Tilni (Lotin / Kirill) almashtirish skripti -->
+    <script>
+        // Lotin va Kirill matnlar bazasi
+        const translations = {
+            lat: {
+                langLabel: "Lug‘at tanlash:",
+                badgeText: "100% Tabiiy Mahsulot",
+                brandTitle: "ARGUMON",
+                brandSubtitle: "(Tabiiy shifobaxsh yog‘)",
+                tarkibiTitle: "Tarkibi:",
+                tarkibiText: "100% tabiiy otning tizza va bo‘yin (yol) qismidan olingan toza yog‘.",
+                tayyorlashTitle: "Tayyorlash usuli:",
+                tayyorlashText: "Bir butun idishdagi ARGUMON yog‘iga (40 ml) Menovazin spirtining yarmi (20 ml) qo‘shib, yaxshilab aralashtiriladi.",
+                qollashTitle: "Qo‘llash tartibi:",
+                step1: "1. Mahsulotni surtishdan avval teri sohasini iliq nam latta yoki nam salfetka bilan yaxshilab artib tozalash shart.",
+                step2: "2. Tayyor bo‘lgan aralashma har kuni tunda, uxlashdan oldin kerakli joyga surtiladi.",
+                step3: "3. Nimalar uchun foydalaniladi: mushak og‘rig‘i, singan, chiqib qolgan va peshob ushlay olmaslik, yosh bolalar va kattalar uchun.",
+                tgCaption: "Telegram kanalimiz",
+                tgBtnText: "Telegram kanalga o‘tish"
+            },
+            cyr: {
+                langLabel: "Луғат танлаш:",
+                badgeText: "100% Табиий Маҳсулот",
+                brandTitle: "ARGUMON",
+                brandSubtitle: "(Табиий шифобахш ёғ)",
+                tarkibiTitle: "Таркиби:",
+                tarkibiText: "100% табиий отнинг тизза ва бўйин (ёл) қисмидан олинган тоза ёғ.",
+                tayyorlashTitle: "Тайёрлаш усули:",
+                tayyorlashText: "Бир бутун идишдаги ARGUMON ёғига (40 мл) Меновазин спиртининг ярми (20 мл) қўшиб, яхшилаб аралаштирилади.",
+                qollashTitle: "Қўллаш тартиби:",
+                step1: "1. Маҳсулотни суртишдан аввал тери соҳасини илиқ нам латта ёки нам салфетка билан яхшилаб артиб тозалаш шарт.",
+                step2: "2. Тайёр бўлган аралашма ҳар куни тунда, ухлашдан олдин керакли жойга суртилади.",
+                step3: "3. Нималар учун фойдаланилади: мушак оғриғи, синган, чиқиб қолган ва пешоб ушлай олмаслик, ёш болалар ва катталар учун.",
+                tgCaption: "Телеграм каналимиз",
+                tgBtnText: "Телеграм каналга ўтиш"
+            }
+        };
+
+        /**
+         * Tanlangan alifboga qarab sahifadagi barcha h1 matnlarni yangilaydi
+         * @param {'lat' | 'cyr'} lang
+         */
+        function setLanguage(lang) {
+            try {
+                const data = translations[lang];
+                if (!data) return;
+
+                // Matnlarni yangilash
+                document.getElementById('lang-label').textContent = data.langLabel;
+                document.getElementById('badge-text').textContent = data.badgeText;
+                document.getElementById('brand-title').textContent = data.brandTitle;
+                document.getElementById('brand-subtitle').textContent = data.brandSubtitle;
+                document.getElementById('tarkibi-title').textContent = data.tarkibiTitle;
+                document.getElementById('tarkibi-text').textContent = data.tarkibiText;
+                document.getElementById('tayyorlash-title').textContent = data.tayyorlashTitle;
+                document.getElementById('tayyorlash-text').textContent = data.tayyorlashText;
+                document.getElementById('qollash-title').textContent = data.qollashTitle;
+                document.getElementById('step-1').textContent = data.step1;
+                document.getElementById('step-2').textContent = data.step2;
+                document.getElementById('step-3').textContent = data.step3;
+                document.getElementById('tg-caption').textContent = data.tgCaption;
+                document.getElementById('tg-btn-text').textContent = data.tgBtnText;
+
+                // Tugmalar holatini (aktiv/noaktiv) yangilash
+                const btnLat = document.getElementById('btn-lat');
+                const btnCyr = document.getElementById('btn-cyr');
+
+                if (lang === 'lat') {
+                    btnLat.className = "flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-bold transition-all duration-200 bg-gradient-to-r from-gold-300 to-gold-400 text-royal-950 shadow-sm cursor-pointer";
+                    btnCyr.className = "flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 text-royal-800 hover:text-royal-950 cursor-pointer";
+                } else {
+                    btnCyr.className = "flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-bold transition-all duration-200 bg-gradient-to-r from-gold-300 to-gold-400 text-royal-950 shadow-sm cursor-pointer";
+                    btnLat.className = "flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 text-royal-800 hover:text-royal-950 cursor-pointer";
+                }
+            } catch (error) {
+                console.error("Tilni almashtirishda xatolik yuz berdi:", error);
+            }
+        }
+    </script>
+</body>
+</html>
